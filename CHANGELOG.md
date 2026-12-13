@@ -2,7 +2,7 @@
 
 All notable changes to this project will be documented in this file.
 
-The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/2.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
@@ -27,3 +27,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Fixed
 
 - Improved menu for mobile navigation
+
+[Unreleased]: https://github.com/paulluis-roehl/insature.net/compare/v0.2.3...HEAD
+[0.2.3]: https://github.com/paulluis-roehl/insature.net/compare/v0.2.2...v0.2.3
