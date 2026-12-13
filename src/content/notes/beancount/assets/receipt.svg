@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="var(--color-text)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="rotate(5 32 32)">
+    <path d="M18 4h28v52l-3.5-3-3.5 3-3.5-3-3.5 3-3.5-3-3.5 3-3.5-3-3.5 3z" fill="var(--color-surface)"/>
+    <path d="M26 11h12" stroke-width="2.6"/>
+    <!-- items left, prices right-aligned -->
+    <path d="M23 19h10M23 24h8M23 29h11" stroke="var(--color-muted)"/>
+    <path d="M37 19h4M37 24h4M37 29h4" stroke="var(--color-muted)"/>
+    <path d="M23 36h18" stroke-dasharray="1.5 3"/>
+    <path d="M23 42h7M35 42h6" stroke="var(--color-link-hover)" stroke-width="2.6"/>
+  </g>
+</svg>

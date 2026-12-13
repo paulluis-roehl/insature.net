@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="var(--color-text)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M18 40c-7 0-11-5-10-10s6-8 10-7c1-7 7-12 14-11 5 0 9 4 10 8 6-2 13 2 13 9 0 6-5 11-11 11z" fill="var(--color-surface)"/>
+  <circle cx="16" cy="48" r="3.2" fill="var(--color-surface)"/>
+  <circle cx="10" cy="56" r="2" fill="var(--color-surface)"/>
+  <!-- two euro signs -->
+  <g transform="translate(-3 2.5)">
+    <g id="euro" stroke="var(--color-link)" stroke-width="1.9">
+      <path d="M30.5 23.2A5.2 5.2 0 1 0 30.5 30.8"/>
+      <path d="M21 25.6h6.5M21 28.4h6.5"/>
+    </g>
+    <use href="#euro" transform="translate(15 0)"/>
+  </g>
+</svg>

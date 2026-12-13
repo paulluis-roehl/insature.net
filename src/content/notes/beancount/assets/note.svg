@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="var(--color-text)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="rotate(-8 32 32)">
+    <path d="M10 12h44v30L42 54H10z" fill="var(--color-surface-strong)"/>
+    <path d="M54 42H44a2 2 0 0 0-2 2v10" fill="var(--color-border)"/>
+    <path d="M24 9h16v6H24z" fill="var(--color-link-hover)" stroke="var(--color-link-hover)" opacity="0.55"/>
+    <path d="M16 24c3-2 5 2 8 0s5 2 8 0 5 2 8 0" stroke="var(--color-link)"/>
+    <path d="M16 32c3-2 5 2 8 0s5 2 8 0"/>
+    <path d="M16 40c3-2 5 2 8 0" stroke="var(--color-muted)"/>
+  </g>
+</svg>
