@@ -7,7 +7,7 @@ description: About this website.
 
 Hi! I am Paul Luis.
 I recently finished my PhD in theoretical physics at the University of Cambridge.
-Next, I will work as a postdoctoral researcher at KAIST, Korea.
+Since November 2026 I am working as a postdoctoral researcher at KAIST, Korea.
 
 In my free time I like learning and creating stuff.
 I also love playing board games.
