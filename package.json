@@ -19,6 +19,7 @@
     "astro-d2": "^0.15.0",
     "hast-util-from-html": "^2.0.3",
     "photoswipe": "^5.4.4",
+    "rehype-callouts": "^2.2.0",
     "remark-math": "^6.0.0",
     "temml": "^0.13.5"
   },

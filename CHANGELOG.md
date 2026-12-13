@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 
 - Add support for D2 diagrams
+- Add support for callouts in markdown
 
 ## [0.2.3] - 2026-10-22
 

@@ -3,6 +3,7 @@ import mdx from "@astrojs/mdx";
 import astroD2 from "astro-d2";
 import { unified } from "@astrojs/markdown-remark";
 import remarkMath from "remark-math";
+import rehypeCallouts from "rehype-callouts";
 import rehypeTemml from "./src/lib/rehype-temml.js";
 import remarkD2Theme from "./src/lib/remark-d2-theme.js";
 
@@ -25,7 +26,7 @@ export default defineConfig({
   markdown: {
     processor: unified({
       remarkPlugins: [remarkMath, remarkD2Theme],
-      rehypePlugins: [rehypeTemml],
+      rehypePlugins: [rehypeCallouts, rehypeTemml],
     }),
   },
 });
