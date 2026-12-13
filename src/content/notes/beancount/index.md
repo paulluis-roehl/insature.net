@@ -3,7 +3,7 @@ id: beancount
 aliases: []
 tags: []
 created: 2026-12-06 17:27
-modified: 2026-12-13 22:08
+modified: 2026-12-13 22:17
 title: Beancount
 description: The data science of plaintext accounting.
 ---
@@ -205,6 +205,11 @@ Some of the questions you can now have visualised are:
 - how much did my mini-job earn me in total?
 
 Their answers can then inform your decision-making.
+
+## References
+
+- `beancount`: [github.com/beancount/beancount](https://github.com/beancount/beancount/)
+- `fava`: [github.com/beancount/fava](https://github.com/beancount/fava)
 
 ---
 
