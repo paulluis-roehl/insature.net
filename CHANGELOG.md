@@ -12,6 +12,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Add support for D2 diagrams
 - Add support for callouts in markdown
 
+### Changed
+
+- Moved "View more" button on index page to the left
+
 ## [0.2.3] - 2026-10-22
 
 ### Changed
